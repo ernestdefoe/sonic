@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search\Discussion;
+namespace ErnestDefoe\Sonic\Search\Discussion;
 
-use Ernestdefoe\Sonic\Search\SonicFulltextFilter;
+use ErnestDefoe\Sonic\Search\SonicFulltextFilter;
 use Flarum\Discussion\Search\FulltextFilter as DatabaseFulltextFilter;
 use Illuminate\Database\Eloquent\Builder;
 

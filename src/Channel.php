@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Sonic;
+namespace ErnestDefoe\Sonic;
 
 /**
  * One Sonic Channel connection: a line-based TCP protocol, so a few dozen

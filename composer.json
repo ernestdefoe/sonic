@@ -27,12 +27,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Sonic\\": "src/"
-        }
+            "ErnestDefoe\\Sonic\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Sonic\\Tests\\": "tests/"
+            "ErnestDefoe\\Sonic\\Tests\\": "tests/"
         }
     },
     "extra": {

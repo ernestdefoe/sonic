@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search\User;
+namespace ErnestDefoe\Sonic\Search\User;
 
 use Flarum\User\Search\UserSearcher;
 

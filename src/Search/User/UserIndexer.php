@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search\User;
+namespace ErnestDefoe\Sonic\Search\User;
 
-use Ernestdefoe\Sonic\Search\AbstractIndexer;
+use ErnestDefoe\Sonic\Search\AbstractIndexer;
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;
 

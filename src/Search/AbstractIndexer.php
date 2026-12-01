@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search;
+namespace ErnestDefoe\Sonic\Search;
 
-use Ernestdefoe\Sonic\Channel;
-use Ernestdefoe\Sonic\Sonic;
-use Ernestdefoe\Sonic\SonicException;
+use ErnestDefoe\Sonic\Channel;
+use ErnestDefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\SonicException;
 use Flarum\Database\AbstractModel;
 use Flarum\Search\IndexerInterface;
 use Illuminate\Database\Eloquent\Builder;

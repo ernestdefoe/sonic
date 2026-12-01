@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search\Discussion;
+namespace ErnestDefoe\Sonic\Search\Discussion;
 
-use Ernestdefoe\Sonic\Channel;
-use Ernestdefoe\Sonic\Sonic;
-use Ernestdefoe\Sonic\SonicException;
+use ErnestDefoe\Sonic\Channel;
+use ErnestDefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\SonicException;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Search\IndexerInterface;

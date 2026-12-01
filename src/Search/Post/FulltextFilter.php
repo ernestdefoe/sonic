@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search\Post;
+namespace ErnestDefoe\Sonic\Search\Post;
 
-use Ernestdefoe\Sonic\Search\SonicFulltextFilter;
+use ErnestDefoe\Sonic\Search\SonicFulltextFilter;
 use Flarum\Post\Filter\FulltextFilter as DatabaseFulltextFilter;
 
 class FulltextFilter extends SonicFulltextFilter

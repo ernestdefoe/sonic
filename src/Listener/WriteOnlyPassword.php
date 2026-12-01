@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Listener;
+namespace ErnestDefoe\Sonic\Listener;
 
-use Ernestdefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\Sonic;
 use Flarum\Settings\Event\Deserializing;
 use Flarum\Settings\Event\Saving;
 

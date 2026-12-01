@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Provider;
+namespace ErnestDefoe\Sonic\Provider;
 
-use Ernestdefoe\Sonic\Search\Discussion\SonicDiscussionSearcher;
-use Ernestdefoe\Sonic\Search\Post\SonicPostSearcher;
-use Ernestdefoe\Sonic\Search\User\SonicUserSearcher;
-use Ernestdefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\Search\Discussion\SonicDiscussionSearcher;
+use ErnestDefoe\Sonic\Search\Post\SonicPostSearcher;
+use ErnestDefoe\Sonic\Search\User\SonicUserSearcher;
+use ErnestDefoe\Sonic\Sonic;
 use Flarum\Discussion\Search\DiscussionSearcher;
 use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\Post\Filter\PostSearcher;

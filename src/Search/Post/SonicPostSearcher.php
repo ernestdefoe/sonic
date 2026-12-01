@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search\Post;
+namespace ErnestDefoe\Sonic\Search\Post;
 
 use Flarum\Post\Filter\PostSearcher;
 

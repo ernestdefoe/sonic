@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Sonic;
+namespace ErnestDefoe\Sonic;
 
 use RuntimeException;
 

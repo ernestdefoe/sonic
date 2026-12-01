@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Tests\integration\api;
+namespace ErnestDefoe\Sonic\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Sonic\Sonic;
-use Ernestdefoe\Sonic\Tests\integration\FakeSonic;
+use ErnestDefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\Tests\integration\FakeSonic;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Settings\SettingsRepositoryInterface;

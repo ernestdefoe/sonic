@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search;
+namespace ErnestDefoe\Sonic\Search;
 
 use Flarum\Search\AbstractDriver;
 

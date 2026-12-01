@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Console;
+namespace ErnestDefoe\Sonic\Console;
 
-use Ernestdefoe\Sonic\Job\RebuildJob;
-use Ernestdefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\Job\RebuildJob;
+use ErnestDefoe\Sonic\Sonic;
 use Flarum\Console\AbstractCommand;
 use Illuminate\Contracts\Container\Container;
 use Symfony\Component\Console\Input\InputOption;

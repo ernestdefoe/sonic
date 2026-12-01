@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Tests\integration;
+namespace ErnestDefoe\Sonic\Tests\integration;
 
-use Ernestdefoe\Sonic\Sonic;
-use Ernestdefoe\Sonic\SonicException;
+use ErnestDefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\SonicException;
 
 /**
  * Sonic with the server replaced by a script: a search answers with the ids

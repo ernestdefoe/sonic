@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search\Discussion;
+namespace ErnestDefoe\Sonic\Search\Discussion;
 
 use Flarum\Discussion\Search\DiscussionSearcher;
 

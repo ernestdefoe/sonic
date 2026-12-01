@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search\Discussion;
+namespace ErnestDefoe\Sonic\Search\Discussion;
 
-use Ernestdefoe\Sonic\Search\AbstractIndexer;
+use ErnestDefoe\Sonic\Search\AbstractIndexer;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Illuminate\Database\Eloquent\Builder;

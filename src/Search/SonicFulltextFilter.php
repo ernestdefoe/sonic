@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Search;
+namespace ErnestDefoe\Sonic\Search;
 
-use Ernestdefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\Sonic;
 use Flarum\Search\AbstractFulltextFilter;
 use Flarum\Search\Database\DatabaseSearchState;
 use Flarum\Search\SearchState;

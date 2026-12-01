@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Api\Controller;
+namespace ErnestDefoe\Sonic\Api\Controller;
 
-use Ernestdefoe\Sonic\Job\RebuildJob;
-use Ernestdefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\Job\RebuildJob;
+use ErnestDefoe\Sonic\Sonic;
 use Flarum\Http\RequestUtil;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;

@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Sonic\Job;
+namespace ErnestDefoe\Sonic\Job;
 
-use Ernestdefoe\Sonic\Search\Discussion\DiscussionIndexer;
-use Ernestdefoe\Sonic\Search\Post\PostIndexer;
-use Ernestdefoe\Sonic\Search\User\UserIndexer;
-use Ernestdefoe\Sonic\Sonic;
+use ErnestDefoe\Sonic\Search\Discussion\DiscussionIndexer;
+use ErnestDefoe\Sonic\Search\Post\PostIndexer;
+use ErnestDefoe\Sonic\Search\User\UserIndexer;
+use ErnestDefoe\Sonic\Sonic;
 use Flarum\Queue\AbstractJob;
 use Illuminate\Contracts\Container\Container;
 
