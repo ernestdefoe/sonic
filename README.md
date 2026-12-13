@@ -21,9 +21,10 @@ An idle Sonic uses a few megabytes of RAM.
 - **Permissions stay Flarum's.** Sonic only hands back ids; Flarum loads them through
   its normal visibility rules (private discussions, hidden or unapproved posts,
   restricted tags). Sonic never decides who sees what.
-- **Never hangs a page.** If Sonic is down, searches fall back to the database within
-  about a second, and the failure is remembered for 30 seconds so later requests skip
-  Sonic straight away.
+- **Never hangs a page.** If Sonic is down, searches fall back to the database:
+  connecting gives up after one second, and a search that connects but gets no
+  answer gives up after two more. The failure is remembered for 30 seconds so later
+  requests skip Sonic straight away.
 - **Light on writes.** A new reply is appended to its discussion's entry instead of
   re-reading the thread, and saves that don't change any searchable text (a user's
   last-seen time, a reply counter) never contact Sonic.
